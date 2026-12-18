@@ -219,7 +219,7 @@ I am a PhD candidate in the Economics Department at the University of Chicago.
 <div class="paper-entry">
   <div class="paper-body">
     <div class="paper-text">
-      <a class="paper-title" href="/files/NLsampling.pdf">Exact Simulation of Nested Logit Draws</a>
+      <a class="paper-title" href="/files/NLsampling.pdf">Exact Simulation of Nested Logit Errors</a>
       <div class="paper-meta paper-status">Updated December 2026</div>
       <div class="paper-meta paper-status"><em>In preparation for submission</em></div>
 
@@ -230,10 +230,10 @@ I am a PhD candidate in the Economics Department at the University of Chicago.
         <a class="toggle-btn toggle-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7538980">SSRN</a>
         <a class="toggle-btn toggle-link" href="https://github.com/MMaydanchik/exact-nl-sim">Code</a>
       </div>
-      <div id="nl-panel-abstract" class="toggle-panel">I present a simple, fast, and exact method for simulating nested logit errors for trees of arbitrary depth and structure. Nested logit errors decompose into standard Gumbel and positive stable components, both of which can be drawn in closed form. Versions of this result have long existed across several literatures, which I connect here to give the method in full generality. Monte Carlo simulations show that the method reproduces the nested logit distribution and its choice probabilities, and timing benchmarks show that it scales well in both draws and parameters. I compare it with two existing numerical methods and three approximations. It is more accurate than the approximations and much faster than the numerical methods, so it should be preferred in applications that require simulated errors.</div>
+      <div id="nl-panel-abstract" class="toggle-panel">I present a simple, fast, and exact method for simulating nested logit errors for trees of arbitrary depth and structure. Nested logit errors decompose into standard Gumbel and positive stable components, both of which can be drawn in closed form. Versions of this result have long existed across several literatures, which I connect here to give the method in full generality. Monte Carlo simulations show that the method reproduces the nested logit's error distribution and choice probabilities, and timing benchmarks show that it scales well in both draws and parameters. I compare it with two existing numerical methods and three approximations. It is more accurate than the approximations and much faster than the numerical methods, so it should be preferred in applications that require simulated errors.</div>
     </div>
     <div class="paper-figure">
-      <img src="/images/NLsampling_Fig2c.png" alt="Figure from Exact Simulation of Nested Logit Draws">
+      <img src="/images/NLsampling_Fig2c.png" alt="Figure from Exact Simulation of Nested Logit Errors">
     </div>
   </div>
 </div>
