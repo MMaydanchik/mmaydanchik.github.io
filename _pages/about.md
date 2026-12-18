@@ -221,7 +221,7 @@ I am a PhD candidate in the Economics Department at the University of Chicago.
     <div class="paper-text">
       <a class="paper-title" href="/files/NLsampling.pdf">Exact Simulation of Nested Logit Errors</a>
       <div class="paper-meta paper-status">Updated December 2026</div>
-      <div class="paper-meta paper-status"><em>In preparation for submission</em></div>
+      <div class="paper-meta paper-status"><em>Submitted</em></div>
 
       <input type="checkbox" id="nl-abstract" class="toggle-radio">
       <div class="toggle-row">
